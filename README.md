@@ -31,7 +31,7 @@ for give/want lists, and per-account evaluation history. The locked product live
 1. Clone the repository:
 
 ```bash
-git clone <your-fork-or-repo-url> toyswapper
+git clone https://github.com/mikeZ98/toy-swapper.git toyswapper
 cd toyswapper
 ```
 
